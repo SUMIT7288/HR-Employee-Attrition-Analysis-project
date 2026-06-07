@@ -1,0 +1,6 @@
+{
+  "name": "HR Employee Attrition Analytics",
+  "description": "Interactive data analytics, machine-learning risk prediction, and server-side Gemini AI retention advisory dashboard modeled after the HR Attrition analysis of 1,470+ employee records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
